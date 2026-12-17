@@ -1,17 +1,19 @@
-**¡Hey! 👋 Nice to meet you**. I'm a Fullstack Dev, specialized in Web & Mobile Front-end development.
+**¡Hey there! 👋 Nice to meet you**. I'm Eli, a Fullstack Dev, specialized in Web & Mobile Front-end development
 
 Some things about me:
 - 👨 I'm very curious and always trying new stuff
-- 🔬 I like to understand concepts deeply
-- 📚 Love learning new languages
+- 📚 Love learning new languages (the spoken ones 😅)
+- 🛡️ Looking forward to learn more about security
 
 My tech stack:
 
 - **UI Frameworks**: Astro, Next.js, React.js
+- **Backend Frameworks**: Express.js, Hono.js
 - **Style Frameworks & libs**: TailwindCSS, Shadcn
 - **Languages**: TypeScript/JavaScript
 - **Mobile**: Expo, React Native
 - **Testing**: Jest, Playwright
+- **DBs**: Postgres, MySQL, SQLite
 
 ---
 
@@ -25,7 +27,7 @@ You can reach out to me on:
 
 Previous contributions
 --------------------------
-Contributed to freeCodeCamp in translations to spanish, with the goal of expanding the scope of the articles to the spanish community. This is one of the books I've translated:
+Contributed to freeCodeCamp in translations to spanish, with the goal of expanding the scope of the articles to the spanish community. This is one of the books I enjoyed translating:
 
 <p align="left">
   <a href="https://www.freecodecamp.org/espanol/news/gitting-things-done-una-guia-visual-y-practica-para-git-libro-completo/" title="Gitting Things Done – Una guía visual y práctica para Git [Libro completo]"><img src="https://www.freecodecamp.org/espanol/news/content/images/size/w2000/2024/01/Gitting-Things-Done-Cover-with-Photo.png" alt="="Gitting Things Done – Una guía visual y práctica para Git - Libro Completo" width="500px" align="left" /></a>
